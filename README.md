@@ -4,7 +4,7 @@ iNORG is an open-source solver for multi-orbital quantum impurity problems, base
 
 - Code paper: [arXiv:2607.13993](https://arxiv.org/abs/2607.13993)
 
-If you have any questions about iNORG, please feel free to contact me at: jmw.phys@gmail.com or jiaming.w@rutgers.edu
+If you have any questions about iNORG, please feel free to contact us.
 
 ## Version
 
