@@ -2,7 +2,6 @@
 
 iNORG is an open-source solver for multi-orbital quantum impurity problems, based on the natural orbitals renormalization group (NORG). It can be used as the impurity solver in dynamical mean-field theory (DMFT) and in DFT+DMFT calculations. iNORG is written in C++ with MPI and Intel MKL, and it is actively maintained.
 
-- User manual: https://jmw-phys.github.io/iNORG/
 - Code paper: [arXiv:2607.13993](https://arxiv.org/abs/2607.13993)
 
 If you have any questions about iNORG, please feel free to contact me at: jmw.phys@gmail.com or jiaming.w@rutgers.edu
@@ -17,7 +16,7 @@ To install iNORG, follow these steps:
 
 1. Clone the repository:
 ```bash
-$ git clone https://github.com/jmw-phys/iNORG.git
+$ git clone https://github.com/QTMEC-RUC/iNORG/
 $ cd iNORG
 ```
 
@@ -52,7 +51,7 @@ GNU AFFERO General Public License Version 3
 
 ## Documentation
 
-The user manual is online at https://jmw-phys.github.io/iNORG/. Its sources are in the `docs/` folder.
+Its sources are in the `docs/` folder.
 
 The implementation algorithms and the user manual of iNORG are described in:
 Jia-Ming Wang, Yi-Heng Tian, Yin Chen, Ru Zheng, Rong-Qiang He, Zhong-Yi Lu, *iNORG: An open-source quantum impurity solver package based on the natural orbitals renormalization group*, [arXiv:2607.13993 (2026)](https://arxiv.org/abs/2607.13993).
@@ -85,4 +84,4 @@ Version: v1.10.01 @ 2025.04.30
 Version: v1.10.02 @ 2026.10.11
     realized: Mode 0 (Bethe lattice DMFT) fits a particle-hole symmetric bath by default (new key bath_ph_symm; needs bethe_mu = 0 and odd fit_nbaths). The diagonal Re Sigma is set to zero before the self-energy is stored, compared or mixed.
     realized: New mode-0 key pulay_mixing (default 0): plain substitution in every iteration; set 1 for Pulay mixing of the self-energy.
-    note: The tutorial directories were renamed to match the examples of the iNORG paper; an online user manual is available at https://jmw-phys.github.io/iNORG/.
+    note: The tutorial directories were renamed to match the examples of the iNORG paper.
